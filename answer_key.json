@@ -1,0 +1,688 @@
+[
+  {
+    "question_id": 1,
+    "kind": "multi",
+    "image": "images/led_matrix_display_3.png",
+    "question": "Which statements apply to this output? (Select ALL that apply)",
+    "correct_answers": [
+      {
+        "label": "What does it do, - How does it work?  Quirks",
+        "text": "A grid (various sizes) of LEDs arranged such that any combination of LEDs can be lit up by applying power and ground to specific rows and columns. Essentially LEDs wired so they use a co-ordinate system to be illuminated. Requires a microcontroller or similar to operate"
+      },
+      {
+        "label": "Typical uses",
+        "text": "Bus and train stop displays. Crude advertising. Traffic / motorway warning signs that change their image depending on conditions."
+      }
+    ],
+    "why": "Answer: LED Matrix Display"
+  },
+  {
+    "question_id": 2,
+    "kind": "multi",
+    "image": "images/dpdt_relay_1.png",
+    "question": "Which statements apply to this output? (Select ALL that apply)",
+    "correct_answers": [
+      {
+        "label": "Typical uses",
+        "text": "Used where a low power,voltage or current circuit is required to turn on a high current/voltage circuit and provide electrical isolation. Smart plugs. Machinery attached to low voltage human interfaces. Cars, to control headlights, heated window, indicators and many other systems."
+      },
+      {
+        "label": "What does it do, - How does it work?  Quirks",
+        "text": "An electro magnet, which when energised pulls a switch contact across, completing or breaking a circuit. Has the effect of isolating one circuit from another. Allows a low power circuit to control a high power circuit. Allows DC circuits to interface with AC circuit"
+      }
+    ],
+    "why": "Answer: DPDT Relay"
+  },
+  {
+    "question_id": 3,
+    "kind": "multi",
+    "image": "images/led_2.png",
+    "question": "Which statements apply to this output? (Select ALL that apply)",
+    "correct_answers": [
+      {
+        "label": "What does it do, - How does it work?  Quirks",
+        "text": "Produces light when DC current passes from anode to cathode. One way only. Brightness can be controlled through PWM. (pulse Width Modulation)"
+      },
+      {
+        "label": "Typical uses",
+        "text": "Anywhere light is required. Must use DC current. (AC versions exist, but they have an AC to DC convertor circuit in front of them) Small electronics devices, all the way up to super bright flood lights, car headlights (modern) - Basically everywhere nowadays."
+      }
+    ],
+    "why": "Answer: LED"
+  },
+  {
+    "question_id": 4,
+    "kind": "mcq",
+    "image": "images/linear_actuator_1.png",
+    "question": "What output component is shown?",
+    "correct_answers": [
+      {
+        "label": "",
+        "text": "Linear Actuator"
+      }
+    ],
+    "why": "Converts DC current into long range linear movement, both forwards and backwards."
+  },
+  {
+    "question_id": 5,
+    "kind": "mcq",
+    "image": "images/brushless_motor_2.png",
+    "question": "What output component is shown?",
+    "correct_answers": [
+      {
+        "label": "",
+        "text": "Brushless Motor"
+      }
+    ],
+    "why": ""
+  },
+  {
+    "question_id": 6,
+    "kind": "multi",
+    "image": "images/lcd_display_1.png",
+    "question": "Which statements apply to this output? (Select ALL that apply)",
+    "correct_answers": [
+      {
+        "label": "Typical uses",
+        "text": "Calculators, Phones, Small electronic devices all the way up to TVs."
+      },
+      {
+        "label": "What does it do, - How does it work?  Quirks",
+        "text": "Produces text or graphical output. Anywhere from a couple of lines of text in 1 colour (monochrome), all the way up to full size, full colour displays used as TVs Requires a computer or microncotroller to operate and provide data to display"
+      }
+    ],
+    "why": "Answer: LCD Display"
+  },
+  {
+    "question_id": 7,
+    "kind": "mcq",
+    "image": "images/led_3.jpg",
+    "question": "What output component is shown?",
+    "correct_answers": [
+      {
+        "label": "",
+        "text": "LED"
+      }
+    ],
+    "why": "Produces light when DC current passes from anode to cathode. One way only. Brightness can be controlled through PWM. (pulse Width Modulation)"
+  },
+  {
+    "question_id": 8,
+    "kind": "mcq",
+    "image": "images/electromagnet_3.png",
+    "question": "What output component is shown?",
+    "correct_answers": [
+      {
+        "label": "",
+        "text": "Electromagnet"
+      }
+    ],
+    "why": "Passing DC current through a coil of wire generates an electromagnet which can be used to pick up objects"
+  },
+  {
+    "question_id": 9,
+    "kind": "multi",
+    "image": "images/vibrating_motor_2.png",
+    "question": "Which statements apply to this output? (Select ALL that apply)",
+    "correct_answers": [
+      {
+        "label": "Typical uses",
+        "text": "Games console controllers, Smart phones/watches. Provide what is known as 'haptic' feedback (touch rather than sound/light). Also used in machinery and factory processes (e.g. to shake, or agitate chemicals or components on a production line)"
+      },
+      {
+        "label": "What does it do, - How does it work?  Quirks",
+        "text": "Just a DC motor (usually) with an off centre mass attached to it. This causes an imbalance when the motor spins, causing the unit to vibrate."
+      }
+    ],
+    "why": "Answer: Vibrating Motor"
+  },
+  {
+    "question_id": 10,
+    "kind": "multi",
+    "image": "images/linear_actuator_1.png",
+    "question": "Which statements apply to this output? (Select ALL that apply)",
+    "correct_answers": [
+      {
+        "label": "Typical uses",
+        "text": "Machinery. Aircraft wing flap actuators. Robotics."
+      },
+      {
+        "label": "What does it do, - How does it work?  Quirks",
+        "text": "Converts DC current into long range linear movement, both forwards and backwards."
+      }
+    ],
+    "why": "Answer: Linear Actuator"
+  },
+  {
+    "question_id": 11,
+    "kind": "multi",
+    "image": "images/dc_motor_1.png",
+    "question": "Which statements apply to this output? (Select ALL that apply)",
+    "correct_answers": [
+      {
+        "label": "Typical uses",
+        "text": "Toys, Machinery, drills - Anything battery powered that requires non-complex motion."
+      },
+      {
+        "label": "What does it do, - How does it work?  Quirks",
+        "text": "Produces rotary movement from DC electrical current. High speed, but low torque. Often need to be coupled with a gearbox Need a driver if used with microcontroller. Can control speed via PWM Cannot pause, or easily turn to a specific angle. Hard"
+      }
+    ],
+    "why": "Answer: DC Motor"
+  },
+  {
+    "question_id": 12,
+    "kind": "multi",
+    "image": "images/servo_motor_1.png",
+    "question": "Which statements apply to this output? (Select ALL that apply)",
+    "correct_answers": [
+      {
+        "label": "What does it do, - How does it work?  Quirks",
+        "text": "Can move to specific angles or rotation, but is usually limited to maybe 180 - 250 degrees. A potentiometer is built into the motor and a gearbox which provides positional feedback, low speed and high torque. Require a PWM signal (or a micrcontroler) to provide positional instruction - Cannot just be connected to a battery and work."
+      },
+      {
+        "label": "Typical uses",
+        "text": "Robotics, machinery, RC cars."
+      }
+    ],
+    "why": "Answer: Servo Motor"
+  },
+  {
+    "question_id": 13,
+    "kind": "mcq",
+    "image": "images/7_segment_display_2.png",
+    "question": "What output component is shown?",
+    "correct_answers": [
+      {
+        "label": "",
+        "text": "7-Segment Display"
+      }
+    ],
+    "why": "Essentially 7 (or more) LEDS arranged into a pattern that looks like the number 8. By selectivley lighting or not lighting these LEDs, and digit from 0 to 9 can be displayed, and some letters. There are also alphanumeric versions with more LEDs that can do advanced letters, characters Available as stand alone, or combined together. They require a driver chip to operate, or many outputs on a microcontroller."
+  },
+  {
+    "question_id": 14,
+    "kind": "multi",
+    "image": "images/dc_motor_with_reduction_gearbox_2.png",
+    "question": "Which statements apply to this output? (Select ALL that apply)",
+    "correct_answers": [
+      {
+        "label": "Typical uses",
+        "text": "Toys, Machinery, drills - Anything battery powered that requires non-complex motion, but requires a step up in torque or speed beyond what a motor on it's own can provide"
+      },
+      {
+        "label": "What does it do, - How does it work?  Quirks",
+        "text": "A DC motor but with reduction or speed increasing gearbox attached to change to alter speed or toruqe characteristics"
+      }
+    ],
+    "why": "Answer: DC Motor with reduction gearbox"
+  },
+  {
+    "question_id": 15,
+    "kind": "mcq",
+    "image": "images/loudspeaker_1.png",
+    "question": "What output component is shown?",
+    "correct_answers": [
+      {
+        "label": "",
+        "text": "Loudspeaker"
+      }
+    ],
+    "why": "Produces sound from a varying electrical current. Requires a driver if connecting to a microcontroller. Can produce any sound or tone."
+  },
+  {
+    "question_id": 16,
+    "kind": "multi",
+    "image": "images/resistive_element_1.png",
+    "question": "Which statements apply to this output? (Select ALL that apply)",
+    "correct_answers": [
+      {
+        "label": "What does it do, - How does it work?  Quirks",
+        "text": "Essentially a resistor. Restricts the flow of current, and dissipates it as heat (but designed to handle heat)."
+      },
+      {
+        "label": "Typical uses",
+        "text": "Used anywhere electrical heating is required. Toasters, Ovens, Fan Heaters, Hair dryers, Dishwaser/washing machine (for warming water), Kettle."
+      }
+    ],
+    "why": "Answer: Resistive Element"
+  },
+  {
+    "question_id": 17,
+    "kind": "mcq",
+    "image": "images/rgb_led_2.png",
+    "question": "What output component is shown?",
+    "correct_answers": [
+      {
+        "label": "",
+        "text": "RGB LED"
+      }
+    ],
+    "why": "Produces light when DC current passes from anode to cathode, but contains 3 separate coloured LEDs in one case. Come in 'common cathode' and 'common annode' versions (the 3 LEDs sharing a positive or ground connection) One way only. Brightness can be controlled through PWM. (pulse Width Modulation)"
+  },
+  {
+    "question_id": 18,
+    "kind": "mcq",
+    "image": "images/vibrating_motor_1.png",
+    "question": "What output component is shown?",
+    "correct_answers": [
+      {
+        "label": "",
+        "text": "Vibrating Motor"
+      }
+    ],
+    "why": "Just a DC motor (usually) with an off centre mass attached to it. This causes an imbalance when the motor spins, causing the unit to vibrate."
+  },
+  {
+    "question_id": 19,
+    "kind": "mcq",
+    "image": "images/piezo_transducer_speaker_4.png",
+    "question": "What output component is shown?",
+    "correct_answers": [
+      {
+        "label": "",
+        "text": "Piezo Transducer (speaker)"
+      }
+    ],
+    "why": "Produces sound from a varying electrical current. Requires a driver if connecting to a microcontroller. Can produce any sound or tone, though lower quality than speakers."
+  },
+  {
+    "question_id": 20,
+    "kind": "multi",
+    "image": "images/7_segment_display_4.png",
+    "question": "Which statements apply to this output? (Select ALL that apply)",
+    "correct_answers": [
+      {
+        "label": "Typical uses",
+        "text": "Bus and train stop displays. Machine electronics displays (e.g. lathe) where ruggedness and size is prioritised over prettiness) In the past - Calculators, VCRs, DVD players,"
+      },
+      {
+        "label": "What does it do, - How does it work?  Quirks",
+        "text": "Essentially 7 (or more) LEDS arranged into a pattern that looks like the number 8. By selectivley lighting or not lighting these LEDs, and digit from 0 to 9 can be displayed, and some letters. There are also alphanumeric versions with more LEDs that can do advanced letters, characters Available as stand alone, or combined together. They require a driver chip to operate, or many outputs on a microcontroller."
+      }
+    ],
+    "why": "Answer: 7-Segment Display"
+  },
+  {
+    "question_id": 21,
+    "kind": "mcq",
+    "image": "images/solenoid_valve_4.png",
+    "question": "What output component is shown?",
+    "correct_answers": [
+      {
+        "label": "",
+        "text": "Solenoid valve"
+      }
+    ],
+    "why": "A solenoid, but the linear actuator is attached to a hydraulic or pneumatic valve to control the flow of liquids or air."
+  },
+  {
+    "question_id": 22,
+    "kind": "mcq",
+    "image": "images/addressable_led_neopixel_1.png",
+    "question": "What output component is shown?",
+    "correct_answers": [
+      {
+        "label": "",
+        "text": "Addressable LED (NeoPixel)"
+      }
+    ],
+    "why": "Basically, RGB, or regular LEDs, but each LED has a unique microcontroller chip connected to a data line with a unique 'address'. This means each LED in a strip, line, grid can be controlled in colour, brightness or sequence by sending data to the LED strip. Has to be used with a microcontroller & code- Won't work without Data. Can produce incredibly advanced lighting patterns, graphics, and displays with code."
+  },
+  {
+    "question_id": 23,
+    "kind": "mcq",
+    "image": "images/resistive_element_1.png",
+    "question": "What output component is shown?",
+    "correct_answers": [
+      {
+        "label": "",
+        "text": "Resistive Element"
+      }
+    ],
+    "why": "Essentially a resistor. Restricts the flow of current, and dissipates it as heat (but designed to handle heat)."
+  },
+  {
+    "question_id": 24,
+    "kind": "mcq",
+    "image": "images/dc_motor_with_reduction_gearbox_2.png",
+    "question": "What output component is shown?",
+    "correct_answers": [
+      {
+        "label": "",
+        "text": "DC Motor with reduction gearbox"
+      }
+    ],
+    "why": "A DC motor but with reduction or speed increasing gearbox attached to change to alter speed or toruqe characteristics"
+  },
+  {
+    "question_id": 25,
+    "kind": "mcq",
+    "image": "images/spdt_relay_3.png",
+    "question": "What output component is shown?",
+    "correct_answers": [
+      {
+        "label": "",
+        "text": "SPDT Relay"
+      }
+    ],
+    "why": "An electro magnet, which when energised pulls a switch contact across, completing or breaking a circuit. Has the effect of isolating one circuit from another. Allows a low power circuit to control a high power circuit. Allows DC circuits to interface with AC circuits"
+  },
+  {
+    "question_id": 26,
+    "kind": "multi",
+    "image": "images/stepper_motor_2.png",
+    "question": "Which statements apply to this output? (Select ALL that apply)",
+    "correct_answers": [
+      {
+        "label": "What does it do, - How does it work?  Quirks",
+        "text": "Can move in small, incremental 'steps'. Can move to exact angles. Hold positions. Vary speed. Reverse. A very controllable output. Can do continuous 360 Degree rotation Requires a microcontroller and driver circuit to operate. Will only move with specific sequenced pulses of electricity to the right coils in the right order"
+      },
+      {
+        "label": "Typical uses",
+        "text": "3D printers, Machinery. Precision robotics"
+      }
+    ],
+    "why": "Answer: Stepper Motor"
+  },
+  {
+    "question_id": 27,
+    "kind": "multi",
+    "image": "images/addressable_led_neopixel_1.png",
+    "question": "Which statements apply to this output? (Select ALL that apply)",
+    "correct_answers": [
+      {
+        "label": "Typical uses",
+        "text": "Advertising displays Club, disco lighting. Modern car headlights (with automatic dimming zones, or selective blanking (Teslas/Mercedes high end)"
+      },
+      {
+        "label": "What does it do, - How does it work?  Quirks",
+        "text": "Basically, RGB, or regular LEDs, but each LED has a unique microcontroller chip connected to a data line with a unique 'address'. This means each LED in a strip, line, grid can be controlled in colour, brightness or sequence by sending data to the LED strip. Has to be used with a microcontroller & code- Won't work without Data. Can produce incredibly advanced lighting patterns, graphics, and displays with code."
+      }
+    ],
+    "why": "Answer: Addressable LED (NeoPixel)"
+  },
+  {
+    "question_id": 28,
+    "kind": "multi",
+    "image": "images/solenoid_valve_4.png",
+    "question": "Which statements apply to this output? (Select ALL that apply)",
+    "correct_answers": [
+      {
+        "label": "What does it do, - How does it work?  Quirks",
+        "text": "A solenoid, but the linear actuator is attached to a hydraulic or pneumatic valve to control the flow of liquids or air."
+      },
+      {
+        "label": "Typical uses",
+        "text": "Dishwashers, washing machines. Industrial equipment and machinery. Used a lot in automatic systems that interface electrical control with hydraulic or pneumatic power systems."
+      }
+    ],
+    "why": "Answer: Solenoid valve"
+  },
+  {
+    "question_id": 29,
+    "kind": "mcq",
+    "image": "images/servo_motor_1.png",
+    "question": "What output component is shown?",
+    "correct_answers": [
+      {
+        "label": "",
+        "text": "Servo Motor"
+      }
+    ],
+    "why": "Can move to specific angles or rotation, but is usually limited to maybe 180 - 250 degrees. A potentiometer is built into the motor and a gearbox which provides positional feedback, low speed and high torque. Require a PWM signal (or a micrcontroler) to provide positional instruction - Cannot just be connected to a battery and work."
+  },
+  {
+    "question_id": 30,
+    "kind": "multi",
+    "image": "images/brushless_motor_2.png",
+    "question": "Which statements apply to this output? (Select ALL that apply)",
+    "correct_answers": [
+      {
+        "label": "Typical uses",
+        "text": "Drones, R/C cars/planes. Electric bikes. Electric cars"
+      }
+    ],
+    "why": "Answer: Brushless Motor"
+  },
+  {
+    "question_id": 31,
+    "kind": "multi",
+    "image": "images/electromagnet_3.png",
+    "question": "Which statements apply to this output? (Select ALL that apply)",
+    "correct_answers": [
+      {
+        "label": "Typical uses",
+        "text": "Security door locks. Safety door/guard interlock mechanisms on machinery. Scientific equipment (MRI machines) - Scrap yard cranes."
+      },
+      {
+        "label": "What does it do, - How does it work?  Quirks",
+        "text": "Passing DC current through a coil of wire generates an electromagnet which can be used to pick up objects"
+      }
+    ],
+    "why": "Answer: Electromagnet"
+  },
+  {
+    "question_id": 32,
+    "kind": "mcq",
+    "image": "images/solenoid_2.png",
+    "question": "What output component is shown?",
+    "correct_answers": [
+      {
+        "label": "",
+        "text": "Solenoid"
+      }
+    ],
+    "why": "An Electromagnetic coil is energised by passing current through it, attracts a magnetic component (usually a steel rod ) creating linear movement from DC current They can only produce strong force in one direction (the direction of the magnetic pull) - They are usually returned by a spring, and thus the return force is limited to the spring strength."
+  },
+  {
+    "question_id": 33,
+    "kind": "mcq",
+    "image": "images/stepper_motor_2.png",
+    "question": "What output component is shown?",
+    "correct_answers": [
+      {
+        "label": "",
+        "text": "Stepper Motor"
+      }
+    ],
+    "why": "Can move in small, incremental 'steps'. Can move to exact angles. Hold positions. Vary speed. Reverse. A very controllable output. Can do continuous 360 Degree rotation Requires a microcontroller and driver circuit to operate. Will only move with specific sequenced pulses of electricity to the right coils in the right order"
+  },
+  {
+    "question_id": 34,
+    "kind": "multi",
+    "image": "images/rgb_led_2.png",
+    "question": "Which statements apply to this output? (Select ALL that apply)",
+    "correct_answers": [
+      {
+        "label": "What does it do, - How does it work?  Quirks",
+        "text": "Produces light when DC current passes from anode to cathode, but contains 3 separate coloured LEDs in one case. Come in 'common cathode' and 'common annode' versions (the 3 LEDs sharing a positive or ground connection) One way only. Brightness can be controlled through PWM. (pulse Width Modulation)"
+      },
+      {
+        "label": "Typical uses",
+        "text": "Small electronics (phone displays, TV pixels, notification light on phone. Disco and stage lighting. Mood lighting. Anywhere multiple colours are required from one light source."
+      }
+    ],
+    "why": "Answer: RGB LED"
+  },
+  {
+    "question_id": 35,
+    "kind": "mcq",
+    "image": "images/dpdt_relay_2.png",
+    "question": "What output component is shown?",
+    "correct_answers": [
+      {
+        "label": "",
+        "text": "DPDT Relay"
+      }
+    ],
+    "why": "An electro magnet, which when energised pulls a switch contact across, completing or breaking a circuit. Has the effect of isolating one circuit from another. Allows a low power circuit to control a high power circuit. Allows DC circuits to interface with AC circuit"
+  },
+  {
+    "question_id": 36,
+    "kind": "multi",
+    "image": "images/filament_bulb_2.png",
+    "question": "Which statements apply to this output? (Select ALL that apply)",
+    "correct_answers": [
+      {
+        "label": "Typical uses",
+        "text": "Car headlights (Halogen, Xenon) - Oven lights (as LEDs wont survive the heat) Heaters for reptile containers. Used to be used for building lighting, but less common now due to efficiency."
+      },
+      {
+        "label": "What does it do, - How does it work?  Quirks",
+        "text": "Produces light output. Very bright, low cost. Can be connected either way round, works with AC/DC circuits Warmer / Softer light tones. Can also be used as a crude heat source Not very energy efficient, produces a lot of waste heat Delicate and can burn out over time Generally cheaper per unit of light output (though LEDs have caught up massivly in recent years"
+      }
+    ],
+    "why": "Answer: Filament bulb"
+  },
+  {
+    "question_id": 37,
+    "kind": "mcq",
+    "image": "images/filament_bulb_2.png",
+    "question": "What output component is shown?",
+    "correct_answers": [
+      {
+        "label": "",
+        "text": "Filament bulb"
+      }
+    ],
+    "why": "Produces light output. Very bright, low cost. Can be connected either way round, works with AC/DC circuits Warmer / Softer light tones. Can also be used as a crude heat source Not very energy efficient, produces a lot of waste heat Delicate and can burn out over time Generally cheaper per unit of light output (though LEDs have caught up massivly in recent years"
+  },
+  {
+    "question_id": 38,
+    "kind": "multi",
+    "image": "images/loudspeaker_2.png",
+    "question": "Which statements apply to this output? (Select ALL that apply)",
+    "correct_answers": [
+      {
+        "label": "Typical uses",
+        "text": "Radios, TVs, PA systems - Anywhere that needs to produce authentic sound"
+      },
+      {
+        "label": "What does it do, - How does it work?  Quirks",
+        "text": "Produces sound from a varying electrical current. Requires a driver if connecting to a microcontroller. Can produce any sound or tone."
+      }
+    ],
+    "why": "Answer: Loudspeaker"
+  },
+  {
+    "question_id": 39,
+    "kind": "mcq",
+    "image": "images/led_matrix_display_1.jpg",
+    "question": "What output component is shown?",
+    "correct_answers": [
+      {
+        "label": "",
+        "text": "LED Matrix Display"
+      }
+    ],
+    "why": "A grid (various sizes) of LEDs arranged such that any combination of LEDs can be lit up by applying power and ground to specific rows and columns. Essentially LEDs wired so they use a co-ordinate system to be illuminated. Requires a microcontroller or similar to operate"
+  },
+  {
+    "question_id": 40,
+    "kind": "mcq",
+    "image": "images/dc_motor_1.png",
+    "question": "What output component is shown?",
+    "correct_answers": [
+      {
+        "label": "",
+        "text": "DC Motor"
+      }
+    ],
+    "why": "Produces rotary movement from DC electrical current. High speed, but low torque. Often need to be coupled with a gearbox Need a driver if used with microcontroller. Can control speed via PWM Cannot pause, or easily turn to a specific angle. Hard"
+  },
+  {
+    "question_id": 41,
+    "kind": "mcq",
+    "image": "images/buzzer_2.png",
+    "question": "What output component is shown?",
+    "correct_answers": [
+      {
+        "label": "",
+        "text": "Buzzer"
+      }
+    ],
+    "why": "Produces sound from electrical current Can only produce one single tone, and cannot be made to vary it's 'noise'"
+  },
+  {
+    "question_id": 42,
+    "kind": "multi",
+    "image": "images/spdt_relay_3.png",
+    "question": "Which statements apply to this output? (Select ALL that apply)",
+    "correct_answers": [
+      {
+        "label": "Typical uses",
+        "text": "Used where a low power,voltage or current circuit is required to turn on a high current/voltage circuit and provide electrical isolation. Smart plugs. Machinery attached to low voltage human interfaces. Cars, to control headlights, heated window, indicators and many other systems."
+      },
+      {
+        "label": "What does it do, - How does it work?  Quirks",
+        "text": "An electro magnet, which when energised pulls a switch contact across, completing or breaking a circuit. Has the effect of isolating one circuit from another. Allows a low power circuit to control a high power circuit. Allows DC circuits to interface with AC circuits"
+      }
+    ],
+    "why": "Answer: SPDT Relay"
+  },
+  {
+    "question_id": 43,
+    "kind": "multi",
+    "image": "images/buzzer_2.png",
+    "question": "Which statements apply to this output? (Select ALL that apply)",
+    "correct_answers": [
+      {
+        "label": "Typical uses",
+        "text": "Alarms, warning beepers."
+      },
+      {
+        "label": "What does it do, - How does it work?  Quirks",
+        "text": "Produces sound from electrical current Can only produce one single tone, and cannot be made to vary it's 'noise'"
+      }
+    ],
+    "why": "Answer: Buzzer"
+  },
+  {
+    "question_id": 44,
+    "kind": "multi",
+    "image": "images/piezo_transducer_speaker_4.png",
+    "question": "Which statements apply to this output? (Select ALL that apply)",
+    "correct_answers": [
+      {
+        "label": "What does it do, - How does it work?  Quirks",
+        "text": "Produces sound from a varying electrical current. Requires a driver if connecting to a microcontroller. Can produce any sound or tone, though lower quality than speakers."
+      },
+      {
+        "label": "Typical uses",
+        "text": "Much smaller and more compact than a speaker and can be used in slim electronics like phones/laptops"
+      }
+    ],
+    "why": "Answer: Piezo Transducer (speaker)"
+  },
+  {
+    "question_id": 45,
+    "kind": "multi",
+    "image": "images/solenoid_1.png",
+    "question": "Which statements apply to this output? (Select ALL that apply)",
+    "correct_answers": [
+      {
+        "label": "What does it do, - How does it work?  Quirks",
+        "text": "An Electromagnetic coil is energised by passing current through it, attracts a magnetic component (usually a steel rod ) creating linear movement from DC current They can only produce strong force in one direction (the direction of the magnetic pull) - They are usually returned by a spring, and thus the return force is limited to the spring strength."
+      },
+      {
+        "label": "Typical uses",
+        "text": "Door locks on cars. Door locks on electronic safes. Robotics and automated equpment on production lines."
+      }
+    ],
+    "why": "Answer: Solenoid"
+  },
+  {
+    "question_id": 46,
+    "kind": "mcq",
+    "image": "images/lcd_display_2.png",
+    "question": "What output component is shown?",
+    "correct_answers": [
+      {
+        "label": "",
+        "text": "LCD Display"
+      }
+    ],
+    "why": "Produces text or graphical output. Anywhere from a couple of lines of text in 1 colour (monochrome), all the way up to full size, full colour displays used as TVs Requires a computer or microncotroller to operate and provide data to display"
+  }
+]
